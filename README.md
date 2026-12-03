@@ -93,8 +93,8 @@ Expansion depends on detection quality, reviewer capacity, product effectiveness
 
 ## Project Deliverables
 
-- V1 Product Requirements Document (PRD)
-- Product Overview Deck
+- [View Product Requirements Document (PRD)](./PulseReel_%20Fast-Mobilizing%20Content%20Detection%20%26%20Response.docx.pdf)
+- [View Product Overview Deck](./PulseReel_Overview_Deck.pptx.pdf)
 
 ## Skills Demonstrated
 
