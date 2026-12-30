@@ -1,15 +1,17 @@
-# PulseReel | AI-Powered Content Safety
+# PulseReel | AI-Led Content Risk Detection & Intervention
 
 **Detect broadly. Intervene narrowly.**
 
 An AI Product Management case study exploring how a short-video platform can identify potentially unsafe physical-world mobilization early without unnecessarily restricting legitimate content.
+
+**Portfolio focus:** AI product management · Trust & Safety · Human-in-the-loop AI · PRD development · AI evaluation
 
 ## Project Overview
 
 | | |
 |---|---|
 | Domain | AI Product Management, Trust & Safety |
-| Platform | Short-video platform with 60M Indian users aged 18–25 |
+| Platform | Conceptual short-video platform; scenario assumes 60M Indian users aged 18–25 |
 | Primary User | Content Safety Reviewer |
 | Project Type | Conceptual product case study |
 | Deliverables | V1 PRD and Product Overview Deck |
@@ -67,6 +69,10 @@ Reviewers can select one of four actions:
 
 Temporary limits include a proposed 60-minute expiry, reassessment, controlled renewal and independent creator appeal.
 
+## Product Requirements & Trade-offs
+
+The V1 PRD documents functional and non-functional requirements, reviewer workflows, system dependencies, fallback mechanisms and access controls. The proposed scope balances detection accuracy, processing latency, inference costs and scalability while retaining human oversight.
+
 ## Measuring Success
 
 | Metric | Proposed V1 Target |
@@ -103,3 +109,7 @@ Expansion depends on detection quality, reviewer capacity, product effectiveness
 ---
 
 *This is a conceptual product case study developed as part of my AI Product Management learning journey. The proposed solution, assumptions and numerical targets require validation before production deployment.*
+
+---
+
+[Sonika Dalakoti — GitHub profile](https://github.com/sonikadalakoti) · [Product portfolio](https://whr.bio/sonikadalakoti)
